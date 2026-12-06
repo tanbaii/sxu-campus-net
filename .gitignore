@@ -1,0 +1,8 @@
+# 本地账号配置（含密码），不要提交
+config.json
+
+# 运行状态、调试快照、日志
+.state/
+*.log
+__pycache__/
+*.pyc

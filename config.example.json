@@ -1,0 +1,30 @@
+{
+  "_说明": "复制本文件为 config.json 后修改。以下划线开头的键会被脚本忽略。",
+  "_username": "学号或工号",
+  "username": "",
+  "password": "",
+  "_username_suffix": "有些学校要运营商后缀，如 @telecom；山西大学一般留空",
+  "username_suffix": "",
+  "_portal_url": "留空=自动探测；自动探测失败时，把浏览器里认证页的完整地址粘到这里",
+  "portal_url": "",
+  "probe_urls": [
+    "http://connect.rom.miui.com/generate_204",
+    "http://www.gstatic.com/generate_204",
+    "http://connectivitycheck.platform.hicloud.com/generate_204"
+  ],
+  "portal_hints": [
+    "http://2.2.2.2/",
+    "https://zportal.sxu.edu.cn/"
+  ],
+  "trusted_portal_origins": [],
+  "check_interval": 30,
+  "retry_interval": 10,
+  "max_retry_interval": 300,
+  "timeout": 8,
+  "_pwd_mode": "plain | md5 | sha1 | base64（默认 plain，登录报密码错误时才需要改）",
+  "pwd_mode": "plain",
+  "insecure_tls": false,
+  "https_fallback": true,
+  "log_file": "auto",
+  "log_level": "INFO"
+}
